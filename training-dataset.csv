@@ -1,0 +1,1005 @@
+feature,data1,data2,data3
+563118,bs,14,sulphuric
+550033,blb,54,carbonate
+538246,blast,65,urea
+777104,black spot,74,potassium
+604422,mildew,72,insecticide
+695706,canker,41,carbonate
+269133,mildew,94,manure
+579150,necrosis,62,urea
+508610,chlorosis,51,sulphate
+201030,wilt,60,herbicide
+141088,necrosis,25,sulphate
+866201,mildew,21,phosphate
+900197,mold,36,sulphate
+674758,wilt,90,sulphate
+128033,leaf curl,61,sulphate
+866708,bs,15,herbicide
+705000,anthracnose,41,pesticide
+370102,mold,13,insecticide
+210872,damping off,67,sulphuric
+945948,blb,20,fertilizer
+505983,canker,25,herbicide
+331870,scab,57,insecticide
+866858,necrosis,51,urea
+690737,blb,45,manure
+866876,curl virus,39,biochar
+246314,rust,29,micronutrient
+915609,bs,61,nitrate
+432002,chlorosis,51,nitrate
+732166,mold,61,fertilizer
+177021,scab,18,fertilizer
+677520,curl virus,42,insecticide
+933995,black spot,51,biofertilizer
+612126,blast,63,sulphate
+421124,chlorosis,93,biofertilizer
+875278,yellowing,89,insecticide
+584624,black spot,97,pesticide
+155432,anthracnose,75,nitrate
+321061,smut,27,phosphate
+727342,leaf curl,97,sulphate
+958487,yellowing,15,urea
+247416,scab,35,nitrate
+587568,blast,50,biofertilizer
+556036,damping off,53,fungicide
+462727,rot,18,fungicide
+744578,mold,27,fertilizer
+201964,blast,98,sulphuric
+182917,mold,85,herbicide
+966536,smut,70,manure
+417193,canker,82,biochar
+842498,necrosis,50,herbicide
+395814,canker,87,potassium
+977391,anthracnose,80,nitrate
+522559,mold,99,phosphate
+467368,mildew,43,phosphate
+390606,rot,69,biofertilizer
+710745,black spot,89,chloride
+370875,bs,53,fungicide
+273118,black spot,61,nitrate
+241553,curl virus,39,nitrate
+167520,rot,14,manure
+589253,smut,53,fungicide
+339802,necrosis,69,micronutrient
+645745,wilt,21,insecticide
+594454,black spot,11,chloride
+132684,mold,77,manure
+559585,scab,11,biochar
+759602,mold,84,compost
+235307,leaf curl,69,sulphuric
+396937,blight,40,compost
+235193,blight,34,compost
+872318,black spot,34,phosphate
+379271,canker,65,compost
+359445,canker,11,sulphuric
+442222,chlorosis,74,carbonate
+625343,blast,15,potassium
+210788,wilt,87,organic mix
+771055,blight,27,biochar
+360389,mold,43,insecticide
+803945,blast,73,fungicide
+574026,canker,66,fertilizer
+919412,blast,71,sulphate
+623029,rot,38,micronutrient
+213429,rust,83,chloride
+828697,wilt,82,fungicide
+438928,rust,33,herbicide
+821751,canker,67,fertilizer
+176007,blast,94,manure
+742238,leaf curl,12,ammonia
+112393,rust,62,sulphate
+985508,smut,60,sulphate
+896823,curl virus,30,organic mix
+409726,rot,26,fertilizer
+774500,yellowing,19,compost
+695291,leaf curl,36,urea
+967223,rust,22,biochar
+434308,leaf curl,45,fertilizer
+522209,chlorosis,78,herbicide
+424546,mildew,11,insecticide
+428388,mold,90,pesticide
+874364,damping off,34,potassium
+383376,yellowing,84,fertilizer
+474384,bs,25,herbicide
+662564,black spot,28,herbicide
+599251,rot,73,manure
+346438,canker,75,biochar
+216234,smut,24,carbonate
+896770,blast,64,biofertilizer
+949240,blast,30,carbonate
+581150,rust,41,nitrate
+726129,blight,88,micronutrient
+173117,mold,61,potassium
+774904,blight,28,organic mix
+498796,blb,93,urea
+684431,wilt,14,pesticide
+151097,blast,38,pesticide
+655278,blight,33,sulphuric
+942646,scab,88,carbonate
+650811,scab,79,sulphate
+334806,rot,11,phosphate
+143322,mildew,44,pesticide
+341634,leaf curl,76,chloride
+614818,yellowing,23,biochar
+635331,black spot,45,organic mix
+533776,damping off,80,urea
+479200,blast,11,ammonia
+884630,rot,54,biochar
+676117,chlorosis,73,fungicide
+422652,bs,67,insecticide
+744500,mildew,39,potassium
+696319,anthracnose,12,micronutrient
+657261,blight,41,sulphate
+595594,black spot,40,manure
+236542,blight,79,urea
+593176,necrosis,31,sulphuric
+537948,leaf curl,84,sulphuric
+951896,curl virus,97,fertilizer
+588114,wilt,46,carbonate
+536711,wilt,86,sulphate
+515101,rot,71,herbicide
+566985,anthracnose,33,biochar
+701492,bs,54,sulphuric
+336984,anthracnose,57,insecticide
+510910,bs,91,biofertilizer
+955430,rot,25,chloride
+704228,anthracnose,97,potassium
+792036,canker,18,fungicide
+427449,blast,52,herbicide
+280163,chlorosis,21,fertilizer
+700260,damping off,79,urea
+669680,necrosis,16,potassium
+843053,yellowing,26,urea
+513322,curl virus,13,sulphate
+529483,damping off,56,insecticide
+521379,damping off,14,manure
+847347,rust,83,biochar
+772727,wilt,40,sulphuric
+985677,mildew,82,sulphate
+702755,blb,77,potassium
+915613,necrosis,92,fungicide
+112493,smut,86,potassium
+205200,wilt,61,compost
+548646,anthracnose,75,potassium
+531074,mold,37,organic mix
+452094,curl virus,12,biochar
+805339,leaf curl,13,chloride
+126165,damping off,36,biochar
+891326,blight,53,phosphate
+738267,black spot,34,organic mix
+168353,scab,27,organic mix
+357360,rot,40,compost
+901410,rust,22,fertilizer
+731642,canker,82,phosphate
+115878,scab,45,fungicide
+556158,rust,83,manure
+107996,canker,19,herbicide
+349260,damping off,82,sulphate
+582704,blast,23,insecticide
+693237,bs,50,herbicide
+871005,leaf curl,39,compost
+888927,black spot,55,manure
+438568,smut,46,chloride
+840876,curl virus,44,biofertilizer
+786106,scab,69,biochar
+490525,leaf curl,95,pesticide
+840178,rust,34,carbonate
+542028,blb,21,pesticide
+385017,black spot,45,micronutrient
+776154,black spot,78,sulphate
+471168,blb,14,urea
+452960,scab,73,ammonia
+334644,blast,58,sulphate
+967507,rot,78,sulphate
+900344,bs,32,sulphate
+301027,smut,14,phosphate
+491370,wilt,90,sulphuric
+746166,damping off,78,biochar
+648308,canker,40,carbonate
+974734,damping off,69,insecticide
+590017,anthracnose,91,micronutrient
+931527,mold,77,ammonia
+328506,blast,72,chloride
+126706,blight,30,organic mix
+672848,rot,52,ammonia
+696904,smut,73,biofertilizer
+859141,blight,45,herbicide
+895939,wilt,57,phosphate
+923165,blast,28,herbicide
+258423,scab,17,nitrate
+370629,wilt,43,manure
+570765,rust,38,nitrate
+274126,chlorosis,53,phosphate
+422432,scab,65,pesticide
+210970,smut,74,manure
+742367,curl virus,78,sulphuric
+514509,canker,63,potassium
+208525,black spot,48,potassium
+392166,scab,34,herbicide
+690932,damping off,37,manure
+147272,mold,55,phosphate
+587967,rot,85,herbicide
+808206,canker,48,manure
+948759,canker,11,organic mix
+842339,bs,58,sulphate
+487544,leaf curl,60,micronutrient
+620125,blast,31,sulphate
+341788,mold,36,compost
+987426,blast,78,pesticide
+735977,mildew,42,organic mix
+410950,smut,88,urea
+649159,wilt,40,chloride
+715955,blb,22,herbicide
+242962,anthracnose,49,chloride
+125044,smut,98,chloride
+968945,mold,97,pesticide
+396185,wilt,88,pesticide
+354982,scab,99,organic mix
+544107,black spot,68,biochar
+873412,scab,53,fungicide
+722441,chlorosis,33,insecticide
+401532,wilt,80,carbonate
+394530,blight,19,potassium
+775142,leaf curl,45,chloride
+684374,necrosis,10,urea
+143771,damping off,40,micronutrient
+275572,blast,40,biofertilizer
+418361,wilt,27,biofertilizer
+440887,chlorosis,10,potassium
+368001,black spot,29,potassium
+270568,leaf curl,47,organic mix
+634174,scab,60,potassium
+761659,bs,27,manure
+221042,damping off,16,pesticide
+574609,necrosis,63,pesticide
+604348,canker,95,nitrate
+454139,canker,65,manure
+950379,bs,81,ammonia
+488236,canker,48,compost
+787515,damping off,69,micronutrient
+129087,leaf curl,26,ammonia
+437966,anthracnose,89,fungicide
+152033,scab,15,biochar
+568872,leaf curl,85,biochar
+640858,curl virus,33,carbonate
+352373,necrosis,71,biofertilizer
+481099,rust,42,sulphate
+452223,anthracnose,75,fertilizer
+189420,mildew,65,insecticide
+365733,wilt,98,urea
+438120,blight,25,potassium
+277720,smut,85,fungicide
+726341,canker,20,nitrate
+790197,blast,16,ammonia
+870668,smut,25,carbonate
+925851,blb,57,urea
+670315,anthracnose,33,phosphate
+503341,blb,66,pesticide
+589457,black spot,42,potassium
+260586,curl virus,14,herbicide
+302360,scab,14,biochar
+686150,blight,79,ammonia
+837830,bs,12,biofertilizer
+669051,canker,97,biochar
+210775,canker,42,pesticide
+215366,curl virus,19,insecticide
+991834,damping off,82,ammonia
+379942,canker,65,organic mix
+297017,canker,40,potassium
+439948,blast,63,nitrate
+932564,smut,90,sulphate
+735084,scab,55,fertilizer
+319773,rot,92,ammonia
+963473,chlorosis,27,organic mix
+392179,scab,32,sulphate
+190652,leaf curl,32,micronutrient
+157228,mold,71,urea
+541367,black spot,86,pesticide
+668969,blight,84,biofertilizer
+124229,curl virus,32,potassium
+649874,leaf curl,59,fertilizer
+425670,blast,31,sulphate
+891944,damping off,38,herbicide
+650462,blight,25,fertilizer
+755703,chlorosis,15,pesticide
+573319,chlorosis,11,fertilizer
+567338,chlorosis,42,urea
+128990,curl virus,19,micronutrient
+244598,wilt,13,fertilizer
+892136,canker,58,potassium
+773118,smut,12,potassium
+746039,canker,87,carbonate
+779527,chlorosis,83,carbonate
+603112,rot,96,insecticide
+417547,mold,72,sulphuric
+743492,canker,84,carbonate
+305926,damping off,36,organic mix
+878962,rust,51,phosphate
+425211,chlorosis,55,phosphate
+324563,necrosis,43,sulphuric
+313429,anthracnose,94,insecticide
+316108,black spot,41,sulphate
+582766,necrosis,75,carbonate
+143968,damping off,93,biochar
+979951,blb,88,pesticide
+798506,black spot,42,biochar
+260401,damping off,94,fertilizer
+247986,rust,11,sulphuric
+605704,blb,36,manure
+839774,necrosis,11,manure
+358254,blast,77,micronutrient
+529026,blight,38,biochar
+253999,rot,71,organic mix
+246143,yellowing,30,insecticide
+742598,rust,77,manure
+105843,bs,67,manure
+661545,damping off,17,sulphate
+653647,wilt,88,chloride
+162557,chlorosis,66,ammonia
+189135,black spot,61,manure
+728864,leaf curl,32,potassium
+772193,leaf curl,94,chloride
+915228,black spot,39,nitrate
+156693,mold,89,biofertilizer
+654377,leaf curl,74,biochar
+946195,mildew,20,compost
+785237,curl virus,53,biochar
+312082,necrosis,74,nitrate
+943712,damping off,89,organic mix
+908466,black spot,99,chloride
+643103,blight,13,biofertilizer
+897983,black spot,92,insecticide
+113774,leaf curl,68,sulphate
+573137,mold,59,nitrate
+285583,scab,79,biofertilizer
+347166,rust,63,micronutrient
+766391,wilt,48,carbonate
+638142,chlorosis,36,chloride
+317842,necrosis,32,potassium
+543236,mildew,46,compost
+217512,bs,34,phosphate
+792593,black spot,68,sulphuric
+715516,anthracnose,32,ammonia
+688640,damping off,20,insecticide
+534966,rust,49,manure
+118109,yellowing,58,herbicide
+389244,blight,10,carbonate
+852059,anthracnose,93,carbonate
+956279,black spot,69,chloride
+324739,blight,49,manure
+427090,black spot,29,micronutrient
+894027,curl virus,63,fungicide
+279746,leaf curl,88,chloride
+236281,anthracnose,27,phosphate
+217594,necrosis,97,nitrate
+396463,smut,48,manure
+686497,chlorosis,72,chloride
+103789,damping off,22,chloride
+368286,scab,66,insecticide
+985032,mold,80,compost
+386503,scab,75,micronutrient
+177779,damping off,17,sulphate
+747014,necrosis,81,carbonate
+230807,blight,22,manure
+169409,leaf curl,24,manure
+279568,scab,58,micronutrient
+945118,black spot,74,fungicide
+403948,wilt,76,urea
+678936,bs,93,herbicide
+341637,rust,64,organic mix
+634194,smut,41,sulphate
+236596,necrosis,19,sulphate
+464659,bs,11,fertilizer
+326602,wilt,38,sulphate
+108422,chlorosis,83,compost
+813664,mildew,86,pesticide
+475367,wilt,86,chloride
+504603,black spot,85,ammonia
+247729,chlorosis,94,phosphate
+874490,smut,28,chloride
+343630,scab,52,biochar
+310847,damping off,88,pesticide
+141596,wilt,27,fertilizer
+300440,bs,79,pesticide
+962309,canker,71,herbicide
+532541,rust,51,micronutrient
+466405,rot,48,biochar
+513688,necrosis,65,biochar
+440101,black spot,85,sulphuric
+413468,wilt,68,manure
+177030,black spot,12,biofertilizer
+677138,blb,19,carbonate
+964698,bs,87,insecticide
+101278,blast,97,organic mix
+918774,scab,97,micronutrient
+900955,rot,42,biochar
+364876,smut,73,chloride
+697286,blb,61,urea
+728981,necrosis,51,insecticide
+962091,canker,71,chloride
+876272,blb,31,fertilizer
+127948,scab,39,biochar
+993839,rot,12,carbonate
+430924,blight,92,compost
+696818,blight,81,compost
+105770,blast,68,biofertilizer
+191072,yellowing,70,fungicide
+469298,blast,71,sulphate
+989133,mildew,45,phosphate
+105916,damping off,86,ammonia
+660617,damping off,33,manure
+159127,rot,57,herbicide
+879281,blb,93,biofertilizer
+710086,mildew,56,sulphuric
+895790,bs,10,biofertilizer
+320659,bs,43,fertilizer
+964177,blb,99,sulphuric
+591479,yellowing,96,insecticide
+236228,wilt,84,sulphuric
+291078,scab,21,biofertilizer
+231571,chlorosis,39,organic mix
+732591,scab,24,phosphate
+420257,rot,96,herbicide
+277953,mold,68,insecticide
+185878,mildew,21,chloride
+908995,blb,60,sulphuric
+649800,leaf curl,99,fungicide
+112829,damping off,13,ammonia
+244792,mold,86,biochar
+299880,mildew,23,pesticide
+447035,black spot,72,micronutrient
+938299,blast,76,pesticide
+872265,curl virus,67,urea
+491632,bs,33,potassium
+950919,blight,96,manure
+965641,rust,51,urea
+796914,mold,62,pesticide
+872540,mold,62,urea
+409628,necrosis,37,carbonate
+331560,blast,95,biochar
+537158,chlorosis,56,compost
+377824,damping off,59,manure
+921428,bs,29,sulphuric
+555534,bs,88,fungicide
+118750,canker,60,manure
+887763,necrosis,59,biofertilizer
+309065,black spot,75,potassium
+237162,mold,86,fertilizer
+933235,leaf curl,54,chloride
+748512,scab,99,organic mix
+722660,bs,53,phosphate
+953590,canker,82,chloride
+959134,yellowing,60,manure
+270236,canker,57,organic mix
+889623,blight,83,nitrate
+114848,blight,76,fungicide
+868013,blight,40,biochar
+567108,yellowing,55,manure
+422368,leaf curl,74,organic mix
+848646,wilt,47,sulphuric
+450197,black spot,11,micronutrient
+926155,bs,91,manure
+685490,bs,54,carbonate
+968703,curl virus,15,nitrate
+941749,mold,74,fertilizer
+312769,smut,49,micronutrient
+221187,yellowing,86,nitrate
+922781,rust,83,insecticide
+428069,chlorosis,64,biochar
+513576,black spot,45,biofertilizer
+272148,blast,14,potassium
+659068,mildew,93,phosphate
+501335,anthracnose,85,insecticide
+248215,blb,35,nitrate
+325862,curl virus,28,fertilizer
+221670,mildew,74,phosphate
+899907,bs,73,sulphate
+135132,wilt,46,biofertilizer
+353924,anthracnose,29,herbicide
+400602,damping off,20,organic mix
+836466,canker,39,fertilizer
+916621,anthracnose,83,biofertilizer
+560329,necrosis,78,herbicide
+797371,rust,83,sulphuric
+997418,mildew,95,organic mix
+793941,blight,48,sulphate
+490044,mildew,47,insecticide
+877296,scab,65,ammonia
+577409,canker,97,urea
+446606,curl virus,38,phosphate
+493123,rot,89,insecticide
+577904,scab,70,micronutrient
+549323,wilt,20,phosphate
+140185,yellowing,58,sulphuric
+373229,curl virus,20,chloride
+286923,canker,87,potassium
+973049,scab,20,biochar
+727574,bs,23,biochar
+370687,bs,85,phosphate
+428884,mold,43,potassium
+209422,yellowing,53,carbonate
+999916,necrosis,19,organic mix
+563363,blight,66,fungicide
+496181,mold,46,phosphate
+132590,curl virus,88,biofertilizer
+447975,bs,21,phosphate
+970501,leaf curl,67,chloride
+787977,wilt,33,fungicide
+560524,canker,25,biofertilizer
+245226,necrosis,20,potassium
+676864,scab,58,ammonia
+372184,wilt,68,herbicide
+933974,rust,68,insecticide
+430947,damping off,51,pesticide
+812134,mildew,11,urea
+208271,necrosis,80,potassium
+499944,anthracnose,69,phosphate
+330212,anthracnose,68,chloride
+906016,rust,77,phosphate
+458455,curl virus,53,pesticide
+422372,mildew,16,urea
+182672,black spot,78,sulphuric
+133088,damping off,45,potassium
+594444,mold,60,urea
+638253,rust,33,fertilizer
+995511,bs,68,compost
+616363,scab,61,micronutrient
+721252,leaf curl,68,manure
+388785,damping off,96,fertilizer
+192560,yellowing,83,manure
+632793,wilt,83,phosphate
+274505,canker,40,carbonate
+337176,mildew,14,biofertilizer
+829106,leaf curl,62,chloride
+705932,damping off,30,organic mix
+787523,blb,13,ammonia
+812634,blast,17,biochar
+444501,canker,64,sulphuric
+794146,black spot,84,fertilizer
+709256,leaf curl,80,compost
+674545,chlorosis,22,insecticide
+155789,anthracnose,35,ammonia
+180088,mildew,15,carbonate
+429408,damping off,48,ammonia
+256491,smut,54,organic mix
+463043,canker,41,phosphate
+201850,canker,56,biofertilizer
+550726,scab,96,organic mix
+659530,black spot,72,herbicide
+196581,black spot,80,organic mix
+713893,anthracnose,57,organic mix
+528344,blast,46,biofertilizer
+504066,blight,53,biofertilizer
+772450,mildew,15,fungicide
+578755,blight,29,phosphate
+103794,bs,91,manure
+895597,anthracnose,81,biochar
+712954,curl virus,38,carbonate
+129773,damping off,49,sulphate
+688380,curl virus,65,urea
+928640,necrosis,18,urea
+320702,anthracnose,39,chloride
+605369,black spot,33,ammonia
+476292,yellowing,96,potassium
+320909,wilt,21,potassium
+628941,leaf curl,70,manure
+738302,mold,80,potassium
+319410,mildew,71,insecticide
+418638,yellowing,85,phosphate
+688267,blight,35,fungicide
+726764,blb,49,sulphate
+216703,rust,46,micronutrient
+430530,blast,88,insecticide
+407083,bs,54,sulphuric
+835253,chlorosis,78,manure
+291888,blight,65,potassium
+294628,rot,58,carbonate
+561905,rot,63,biofertilizer
+621823,anthracnose,42,manure
+634568,blast,27,biochar
+398108,wilt,34,sulphate
+350084,black spot,86,micronutrient
+393837,leaf curl,81,biofertilizer
+989856,rot,92,organic mix
+347511,canker,27,biochar
+976925,mildew,40,potassium
+989829,necrosis,51,sulphuric
+336285,scab,83,urea
+243800,blb,61,biofertilizer
+231038,wilt,97,manure
+460865,anthracnose,37,biofertilizer
+344000,blast,73,chloride
+421884,yellowing,64,phosphate
+465715,mildew,88,fungicide
+951841,wilt,89,micronutrient
+687598,smut,66,fungicide
+752815,rust,27,fungicide
+361225,chlorosis,83,pesticide
+901816,bs,88,urea
+125715,yellowing,43,fertilizer
+771854,yellowing,93,pesticide
+117341,anthracnose,16,pesticide
+721112,mold,41,fungicide
+716392,rust,49,sulphuric
+420509,necrosis,85,biochar
+535078,scab,21,nitrate
+133109,smut,10,sulphuric
+761444,black spot,97,chloride
+712025,smut,72,phosphate
+643330,rust,79,chloride
+251111,rot,25,herbicide
+257290,necrosis,89,biofertilizer
+522138,black spot,90,carbonate
+210961,blight,81,insecticide
+638393,blight,85,manure
+609977,scab,63,pesticide
+453739,rot,90,ammonia
+552371,rust,35,sulphuric
+586852,wilt,13,carbonate
+178784,mildew,20,phosphate
+914213,bs,91,urea
+577315,yellowing,94,chloride
+795519,mildew,57,biofertilizer
+483360,canker,82,biochar
+937642,damping off,80,manure
+231365,rot,80,compost
+189315,rot,72,ammonia
+332124,chlorosis,81,potassium
+245445,blight,28,biochar
+162433,mold,85,organic mix
+985512,yellowing,84,fertilizer
+998933,rot,31,manure
+564270,necrosis,25,micronutrient
+109820,mold,10,insecticide
+997263,black spot,25,urea
+911786,blight,71,manure
+894967,rot,14,potassium
+957472,blb,72,organic mix
+703468,blb,25,phosphate
+318539,curl virus,63,nitrate
+592858,yellowing,15,carbonate
+776540,curl virus,15,urea
+395267,rot,41,potassium
+401905,blight,42,compost
+450214,yellowing,77,sulphuric
+116800,blast,29,manure
+342083,wilt,84,pesticide
+164177,necrosis,71,ammonia
+830552,mildew,46,carbonate
+219862,leaf curl,31,manure
+326901,blast,82,pesticide
+167403,mildew,30,organic mix
+295881,canker,65,nitrate
+190825,blast,99,sulphuric
+290671,mildew,76,ammonia
+880917,necrosis,79,urea
+760759,blb,24,chloride
+697952,mold,57,fungicide
+372430,necrosis,69,sulphate
+452440,yellowing,13,ammonia
+596941,wilt,46,insecticide
+497769,rot,21,nitrate
+171885,leaf curl,35,carbonate
+187232,chlorosis,78,sulphate
+107010,black spot,11,sulphate
+343197,blast,99,potassium
+806882,black spot,77,organic mix
+205500,chlorosis,14,fertilizer
+999445,blast,19,sulphate
+895358,smut,56,potassium
+880093,wilt,91,sulphuric
+613941,black spot,35,biofertilizer
+628435,black spot,41,potassium
+866220,smut,47,sulphuric
+822180,yellowing,38,micronutrient
+899122,blight,21,nitrate
+252022,leaf curl,14,potassium
+827654,blight,68,pesticide
+331727,bs,35,insecticide
+187805,wilt,33,herbicide
+371253,yellowing,10,compost
+862256,curl virus,97,phosphate
+592679,canker,75,urea
+295530,damping off,27,nitrate
+314329,black spot,94,sulphuric
+288255,wilt,14,potassium
+149782,necrosis,65,compost
+619747,necrosis,19,compost
+829553,wilt,65,micronutrient
+277374,anthracnose,28,carbonate
+198138,chlorosis,61,chloride
+798177,mold,89,urea
+582016,mold,54,biochar
+986653,canker,98,pesticide
+828336,rot,28,potassium
+437853,scab,22,fertilizer
+284033,bs,75,nitrate
+660346,scab,47,ammonia
+346955,leaf curl,34,fungicide
+406529,canker,76,fungicide
+552725,anthracnose,94,insecticide
+296760,mold,18,ammonia
+435948,anthracnose,97,ammonia
+571739,anthracnose,99,ammonia
+183859,yellowing,19,micronutrient
+628022,mold,21,ammonia
+115901,chlorosis,43,carbonate
+754255,blast,37,potassium
+208839,leaf curl,91,ammonia
+385062,chlorosis,25,potassium
+192774,blight,79,potassium
+178588,bs,81,pesticide
+382360,rot,42,potassium
+120876,smut,53,compost
+359429,blb,87,ammonia
+966185,canker,20,potassium
+326733,leaf curl,52,pesticide
+535548,rust,66,herbicide
+431257,chlorosis,87,carbonate
+105558,mildew,54,organic mix
+977912,blast,49,herbicide
+644731,blast,56,compost
+331164,bs,35,organic mix
+356940,yellowing,31,micronutrient
+433225,blb,78,biochar
+819664,yellowing,85,urea
+401793,wilt,53,biochar
+926907,yellowing,36,biochar
+430237,scab,16,herbicide
+955379,mold,73,biochar
+216565,mold,36,ammonia
+319862,blast,16,urea
+117977,rot,21,herbicide
+445230,blight,29,urea
+438542,yellowing,23,fertilizer
+355966,smut,28,compost
+612550,blast,23,organic mix
+588079,leaf curl,74,potassium
+579668,yellowing,69,nitrate
+191504,curl virus,48,micronutrient
+218481,blast,99,ammonia
+877213,rot,48,manure
+934118,wilt,35,fungicide
+426377,leaf curl,78,fungicide
+574945,mildew,77,sulphuric
+554483,rust,88,carbonate
+204271,necrosis,74,potassium
+902981,damping off,50,insecticide
+103066,blight,89,ammonia
+607277,scab,96,manure
+482241,blb,35,pesticide
+958429,mold,39,herbicide
+454839,curl virus,56,fertilizer
+871244,chlorosis,29,chloride
+361992,leaf curl,86,organic mix
+163541,curl virus,96,biochar
+742996,rot,63,biofertilizer
+572540,blb,41,biofertilizer
+327860,smut,64,insecticide
+940692,anthracnose,90,phosphate
+169242,smut,58,manure
+184568,yellowing,41,compost
+446891,curl virus,48,chloride
+790581,chlorosis,31,compost
+475435,black spot,87,sulphate
+647528,bs,42,pesticide
+559574,rust,15,ammonia
+717061,canker,88,chloride
+946938,chlorosis,24,chloride
+627808,black spot,93,phosphate
+134429,mildew,91,sulphate
+610567,curl virus,95,sulphuric
+327210,mold,44,biofertilizer
+534392,canker,64,nitrate
+488857,curl virus,13,potassium
+250311,blast,50,chloride
+501758,smut,20,biofertilizer
+616764,mold,60,ammonia
+677985,canker,41,biochar
+494982,yellowing,92,sulphuric
+367022,smut,51,compost
+680084,mildew,34,nitrate
+860463,rot,61,biofertilizer
+765408,necrosis,15,biochar
+278686,chlorosis,72,potassium
+914960,wilt,11,ammonia
+548866,anthracnose,21,urea
+201444,chlorosis,98,fungicide
+152148,leaf curl,71,biochar
+248603,damping off,62,fungicide
+802271,black spot,76,biochar
+965591,leaf curl,60,sulphuric
+938137,canker,38,nitrate
+990748,blb,52,fungicide
+979310,blight,99,biochar
+300929,mold,83,potassium
+309313,mildew,50,fertilizer
+302570,blast,83,ammonia
+797915,blast,90,biochar
+449883,mildew,59,biochar
+618848,mildew,92,urea
+913679,necrosis,79,insecticide
+155526,necrosis,73,micronutrient
+889215,rot,58,ammonia
+316959,rust,63,carbonate
+704898,blb,59,ammonia
+241948,blast,21,biofertilizer
+750439,anthracnose,23,pesticide
+517798,wilt,10,organic mix
+202061,mold,63,biochar
+627666,rust,91,carbonate
+253641,smut,26,phosphate
+131998,rot,15,urea
+818293,yellowing,35,micronutrient
+524868,rot,29,nitrate
+585178,leaf curl,91,compost
+267209,wilt,61,compost
+626011,leaf curl,18,fertilizer
+607170,bs,28,sulphate
+478592,mildew,27,chloride
+597843,scab,72,biochar
+350125,necrosis,25,pesticide
+595380,rot,90,pesticide
+979104,mold,54,chloride
+434203,scab,41,potassium
+140842,mold,10,biochar
+245938,wilt,57,micronutrient
+308586,curl virus,47,sulphuric
+484710,leaf curl,92,nitrate
+373108,rust,83,biochar
+820968,canker,15,sulphuric
+988410,rust,75,biochar
+634392,mildew,30,compost
+402743,chlorosis,27,fungicide
+156701,curl virus,47,organic mix
+126302,mildew,83,phosphate
+860863,mildew,68,compost
+524028,blast,49,herbicide
+648588,damping off,41,urea
+188771,blight,65,micronutrient
+162023,damping off,29,sulphate
+366709,rust,19,manure
+929180,yellowing,51,fertilizer
+303707,mildew,68,phosphate
+208905,damping off,25,manure
+213919,smut,87,carbonate
+121394,mold,92,pesticide
+445970,rust,67,manure
+729306,scab,69,potassium
+324061,mildew,81,fungicide
+291543,smut,67,ammonia
+426825,mold,30,insecticide
+213366,curl virus,51,urea
+701173,black spot,10,chloride
+847051,wilt,13,fertilizer
+154809,chlorosis,91,biofertilizer
+414358,curl virus,76,compost
+507883,blast,86,fungicide
+558029,bs,97,fungicide
+305165,smut,43,herbicide
+717469,leaf curl,39,ammonia
+362841,black spot,15,manure
+222682,canker,53,urea
+472282,canker,32,compost
+268425,canker,16,herbicide
+333924,smut,96,compost
+651963,damping off,96,nitrate
+720095,black spot,70,biofertilizer
+964647,scab,83,potassium
+680384,anthracnose,40,sulphuric
+607900,smut,84,micronutrient
+962488,mold,77,fungicide
+505398,necrosis,46,sulphuric
+710992,chlorosis,98,biochar
+491689,blb,87,carbonate
+809149,smut,37,manure
+290612,blb,39,nitrate
+555626,mold,86,biochar
+558316,chlorosis,23,fungicide
+499174,mildew,83,biochar
+369055,blb,77,carbonate
+751066,curl virus,93,urea
+244631,smut,51,urea
+874711,blast,20,biochar
+738206,damping off,34,ammonia
+215237,canker,45,manure
+152052,black spot,47,organic mix
+873313,damping off,43,pesticide
+665930,scab,91,biofertilizer
+876173,blb,36,compost
+700615,necrosis,29,chloride
+873392,yellowing,26,carbonate
+672458,blb,68,sulphate
+439459,chlorosis,99,sulphuric
+384526,blb,13,micronutrient
+844255,rot,76,carbonate
+444396,necrosis,29,carbonate
+915483,necrosis,57,compost
+508253,blight,48,carbonate
+231611,blight,43,phosphate
+531932,yellowing,11,fungicide
+775600,yellowing,84,carbonate
+894925,leaf curl,69,insecticide
+722576,curl virus,47,chloride
+612986,bs,48,compost
+837776,rot,11,ammonia
+989184,leaf curl,40,sulphuric
+128382,damping off,62,micronutrient
+433408,wilt,99,fertilizer
+192459,damping off,92,ammonia
+957661,leaf curl,83,sulphuric
+344214,black spot,27,potassium
+156616,blast,95,fertilizer
+218289,necrosis,10,urea
+817752,black spot,92,phosphate
+505055,scab,94,organic mix
+628930,mold,84,manure
+795262,smut,13,fertilizer
+253874,leaf curl,76,organic mix
+551938,blast,71,sulphate
+209671,blight,48,chloride
+194829,wilt,81,fertilizer
+527969,chlorosis,59,urea
+625371,chlorosis,33,potassium
+394658,chlorosis,36,pesticide
+734576,blight,14,biofertilizer
+895150,blight,12,pesticide
+924081,wilt,30,sulphuric
+302893,necrosis,30,carbonate
+643209,necrosis,11,biofertilizer
+832115,yellowing,37,carbonate
+528154,black spot,59,biofertilizer
+377387,blb,27,manure
+739800,canker,62,insecticide
+608411,mold,40,carbonate
+652282,yellowing,36,biofertilizer
+361703,mold,15,biofertilizer
+874929,damping off,62,fertilizer
+305250,blb,96,compost
+410528,smut,91,carbonate
+941558,damping off,30,herbicide
+185791,blight,27,carbonate
+547005,blast,76,biochar
+977557,yellowing,76,fertilizer
+887808,necrosis,90,biofertilizer
+491323,wilt,92,fertilizer
+594189,rot,98,nitrate
+274206,necrosis,59,carbonate
+205422,rust,44,biochar
+443466,damping off,28,phosphate
+755957,necrosis,17,carbonate
+668566,damping off,91,sulphuric
+571465,smut,84,ammonia
+742737,mold,36,fungicide
+634505,mildew,59,ammonia
+893850,mold,13,carbonate
+907322,yellowing,66,manure
+474361,mold,93,micronutrient
+955647,yellowing,93,sulphate
+532710,damping off,75,fertilizer
+835227,blast,50,chloride
+435427,chlorosis,49,herbicide
+291717,scab,78,fertilizer
+442864,mold,52,phosphate
+405407,curl virus,23,compost
+585083,blight,94,organic mix
+377113,mildew,94,ammonia
+283951,necrosis,20,chloride
+128020,curl virus,65,sulphate
+209722,blast,67,ammonia
+739759,necrosis,15,compost
+238203,canker,72,biochar
+633724,bs,20,nitrate
+303190,mildew,78,manure
+843236,yellowing,25,sulphate
+410051,scab,67,biochar
+329081,necrosis,66,biochar
+696699,blight,47,ammonia
+386205,curl virus,72,chloride
+342880,chlorosis,78,organic mix
+685218,wilt,53,micronutrient
+186445,bs,89,fertilizer
+980500,curl virus,50,sulphate
+793023,necrosis,13,chloride
+213371,black spot,12,insecticide
+784207,scab,22,organic mix
